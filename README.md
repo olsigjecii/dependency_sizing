@@ -1,3 +1,5 @@
+# Dependency Sizing in Rust 🦀
+
 In the Rust ecosystem, where "crates" are incredibly easy to add, it is tempting to pull in massive libraries for simple tasks. While the Rust compiler is good at removing dead code, oversized dependencies still introduce significant risks:
 
 1. **Supply Chain Risk:** More transitive dependencies mean more strangers' code running on your machine (often via `build.rs`).
